@@ -9,7 +9,7 @@ katex: false
 draft: false
 description: ""
 easy:
-  title: "Was nicht zu unserem Verein passt"
+  title: "Erklärung gegen Rechts"
   summary: "Wir lehnen Rassismus und rechte Gewalt ab. Hier erklären wir unsere Haltung."
   draft: true
   content: |

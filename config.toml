@@ -25,7 +25,7 @@ pagerSize = 4
 name = "Philosophie"
 url = "/unsere-philosophie"
 weight = 10
-params = { simple = "Unsere Ziele" }
+params = { simple = "Das ist uns wichtig" }
 
 [[menus.main]]
 name = "Unvereinbarkeitserklärung"
@@ -62,12 +62,12 @@ url = "/kontakt"
 #[[params.footer_rows]]
 [[params.footer_rows.items]]
 name = "Impressum"
-simple = "Wer die Seite verantwortet"
+simple = "Impressum: Wer für die Website verantwortlich ist"
 url = "/impressum"
 
 [[params.footer_rows.items]]
 name = "Datenschutzerklärung"
-simple = "So schützen wir deine Daten"
+simple = "So gehen wir mit deinen Daten um"
 url = "/datenschutz"
 
 [[params.footer_rows.items]]
