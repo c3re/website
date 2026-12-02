@@ -65,6 +65,21 @@ test("easy-language switch carries the note about possible errors", async ({ pag
     await expect(page.locator("#easy-language")).toHaveAccessibleDescription("Die Texte können noch Fehler haben.");
 });
 
+test("panel notes and status messages follow the easy language", async ({ page }) => {
+    await preferences(page, { "c3re-lang": "leicht" });
+    await mockServices(page);
+    await page.goto("/kontakt/");
+    await page.locator("#a11y-toggle").click();
+    await expect(page.locator("#audio-note")).toHaveText("Für diesen Text gibt es noch keine Aufnahme.");
+    await page.locator('[data-toggle-preference="font"]').click();
+    await expect(page.locator("#preferences-status")).toHaveText("Lesefreundliche Schrift eingeschaltet.");
+    await page.locator("#easy-language").click();
+    await expect(page.locator("#preferences-status")).toHaveText("Originaltext eingeschaltet.");
+    await expect(page.locator("#audio-note")).toHaveText("Die Audiodatei für diese Sprachfassung wird später ergänzt.");
+    await page.locator('[data-toggle-preference="font"]').click();
+    await expect(page.locator("#preferences-status")).toHaveText("Standardschrift eingeschaltet.");
+});
+
 test("easy text shows no stray backslashes or spaces before punctuation", async ({ page }) => {
     await preferences(page, { "c3re-lang": "leicht" });
     await mockServices(page);
