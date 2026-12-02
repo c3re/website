@@ -57,6 +57,25 @@ test("settings work with blocked storage", async ({ page }) => {
     await expect(page.locator("html")).toHaveAttribute("data-language", "easy");
 });
 
+test("easy-language switch carries the note about possible errors", async ({ page }) => {
+    await mockServices(page);
+    await page.goto("/");
+    await page.locator("#a11y-toggle").click();
+    await expect(page.locator("#easy-language-note")).toBeVisible();
+    await expect(page.locator("#easy-language")).toHaveAccessibleDescription("Die Texte können noch Fehler haben.");
+});
+
+test("easy text shows no stray backslashes or spaces before punctuation", async ({ page }) => {
+    await preferences(page, { "c3re-lang": "leicht" });
+    await mockServices(page);
+    for (const path of ["/kontakt/", "/impressum/"]) {
+        await page.goto(path);
+        const text = await page.locator('.content[data-language="easy"]').innerText();
+        expect(text).not.toContain("\\");
+        expect(text).not.toMatch(/ [.,;!?]/);
+    }
+});
+
 test("original content and navigation work without JavaScript", async ({ browser }) => {
     const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 320, height: 900 } });
     const page = await context.newPage();

@@ -100,7 +100,7 @@ easy:
     BIC ist die internationale Kennung der Bank.
     Mit diesen Angaben lässt sich das Konto zuordnen.
 
-    e.G. bedeutet: eingetragene Genossenschaft.
+    eG bedeutet: eingetragene Genossenschaft.
     Bei einer Genossenschaft tragen die Mitglieder gemeinsam das Unternehmen.
 ---
 
