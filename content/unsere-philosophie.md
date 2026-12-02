@@ -75,25 +75,26 @@ easy:
     Die Hackerethik erklärt unsere Ziele und Grenzen:
 
     - Alle Menschen sollen Computer ohne Einschränkungen nutzen können.
-      Das gilt auch für andere Dinge, mit denen man die Welt verstehen kann.
+      Auch andere Dinge helfen beim Verstehen der Welt.
+      Alle Menschen sollen auch diese Dinge nutzen können.
     - Alle Informationen sollen frei zugänglich sein.
     - Misstraue Menschen mit Macht.
       Das gilt auch für Einrichtungen mit Macht.
       Macht soll auf viele Stellen verteilt sein.
       Das heißt Dezentralisierung.
     - Beurteile Hacker nach ihren Taten.
-      Aussehen, Alter und Herkunft sollen dabei keine Rolle spielen.
+      Aussehen, Alter und Herkunft sollen dabei nicht wichtig sein.
       Das gilt auch für Geschlecht, Spezies und gesellschaftliche Stellung.
       Spezies bedeutet: die Art eines Lebewesens.
       Gesellschaftliche Stellung meint zum Beispiel Geld oder Ansehen.
-    - Mit Computern kann man Kunst machen.
-      Mit Computern kann man schöne Dinge schaffen.
+    - Mit Computern können Menschen Kunst machen.
+      Mit Computern können Menschen schöne Dinge schaffen.
     - Computer können dein Leben besser machen.
     - Gehe sorgfältig mit den Daten anderer Menschen um.
       Mache sie nicht kaputt und bringe sie nicht durcheinander.
     - Nutze öffentliche Daten.
       Schütze private Daten.
-      Private Daten sind persönliche Informationen über Menschen.
+      Private Daten sind Informationen über einen Menschen.
 
     Hier findest du die [Hackerethik beim CCC im Original](https://www.ccc.de/de/hackerethik).
 ---

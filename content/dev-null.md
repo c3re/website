@@ -11,7 +11,8 @@ easy:
   content: |
     Hier ist fast nichts.
     Der Name kommt aus dem Computer-System Unix.
-    Daten, die man an /dev/null sendet, werden verworfen.
+    Programme können Daten an /dev/null senden.
+    Dort verschwinden die Daten.
     Der Link unten bringt dich zurück.
 ---
 

@@ -9,7 +9,7 @@ katex: false
 draft: false
 description: ""
 easy:
-  title: "Dateien für den Verein"
+  title: "Dateien von unserem Verein"
   summary: "Hier kannst du wichtige Texte von unserem Verein herunterladen."
   draft: true
   content: |
@@ -19,7 +19,7 @@ easy:
 
     Die Texte sind PDF-Dateien.
     Eine PDF-Datei kannst du zum Beispiel im Browser öffnen.
-    Der Browser ist dein Programm für Internetseiten.
+    Der Browser ist dein Programm für Internet-Seiten.
 
     ## Die Satzung
 
@@ -27,19 +27,19 @@ easy:
 
     [Satzung als PDF herunterladen](/dl/Satzung.pdf)
 
-    ## Die Beitragsordnung
+    ## Die Beitrags-Ordnung {#die-beitragsordnung}
 
     Mitglieder zahlen Geld an den Verein.
-    Dieses Geld heißt Mitgliedsbeitrag.
-    In der Beitragsordnung stehen die Regeln dafür.
+    Dieses Geld heißt Mitglieds-Beitrag.
+    In der Beitrags-Ordnung stehen die Regeln dafür.
 
-    [Beitragsordnung als PDF herunterladen](/dl/Beitragsordnung.pdf)
+    [Beitrags-Ordnung als PDF herunterladen](/dl/Beitragsordnung.pdf)
 
-    ## Die Unvereinbarkeitserklärung
+    ## Die Unvereinbarkeits-Erklärung {#die-unvereinbarkeitserklärung}
 
     Unvereinbar bedeutet: Das passt nicht zusammen.
 
-    [Unvereinbarkeitserklärung als PDF herunterladen](/dl/Unvereinbarkeitserklärung.pdf)
+    [Unvereinbarkeits-Erklärung als PDF herunterladen](/dl/Unvereinbarkeitserklärung.pdf)
 ---
 
 - [Satzung](/dl/Satzung.pdf)

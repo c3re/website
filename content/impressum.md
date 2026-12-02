@@ -21,14 +21,14 @@ easy:
     Die Angaben auf dieser Seite heißen Impressum.
     Sie gelten auch für unser [Profil auf Github](https://github.com/c3re).
     Github ist eine Website.
-    Dort können Menschen zum Beispiel gemeinsam an Computerprogrammen arbeiten.
+    Dort können Menschen zum Beispiel gemeinsam an Computer-Programmen arbeiten.
 
     ## Adresse und Kontakt {#angaben-gemäß--5-tmg}
 
     Im Original steht hier: „Angaben gemäß § 5 TMG“.
     § ist das Zeichen für Paragraf.
     Ein Paragraf ist ein Abschnitt in einem Gesetz.
-    TMG ist die Abkürzung für Telemediengesetz.
+    TMG ist die Abkürzung für Telemedien-Gesetz.
     Der Verweis meint Paragraf 5 in diesem Gesetz.
 
     Das ist die Postadresse des Vereins:
@@ -49,9 +49,9 @@ easy:
 
     ## Wer für den Verein handeln darf {#vertretungsberechtigte-personen}
 
-    Diese drei Personen vertreten den Verein:
+    Diese 3 Personen vertreten den Verein:
 
-    - **Alexander Hubl** ist Vorstandsvorsitzender.
+    - **Alexander Hubl** ist Vorstands-Vorsitzender.
       Er ist der Vorsitzende des Vorstands.
     - **Christian Keßen** ist stellvertretender Vorsitzender.
       Er vertritt den Vorsitzenden.
@@ -61,26 +61,26 @@ easy:
     ## Der Verein ist eingetragen {#eintragung-in-das-vereinsregister}
 
     Es gibt ein amtliches Verzeichnis für Vereine.
-    Das Verzeichnis heißt Vereinsregister.
+    Das Verzeichnis heißt Vereins-Register.
     Unser Verein steht in diesem Verzeichnis.
 
     Das zuständige Gericht führt dieses Verzeichnis.
-    Deshalb heißt es Registergericht.
+    Deshalb heißt es Register-Gericht.
 
-    Registergericht: **Amtsgericht Recklinghausen**\
-    Registernummer: **VR 2840**
+    Register-Gericht: **Amtsgericht Recklinghausen**\
+    Register-Nummer: **VR 2840**
 
     Unter dieser Nummer findest du unseren Verein im Register.
 
     ## Wer für die Inhalte verantwortlich ist {#visd--55-abs-2-rstv}
 
     Im Original steht: „V.i.S.d § 55 Abs. 2 RStV“.
-    V.i.S.d bedeutet hier: verantwortlich im Sinne des.
+    V.i.S.d bedeutet hier: verantwortlich nach der folgenden Regel.
     Abs. bedeutet Absatz.
-    RStV ist die Abkürzung für Rundfunkstaatsvertrag.
+    RStV ist die Abkürzung für Rundfunk-Staatsvertrag.
 
-    Der Verweis meint Paragraf 55, Absatz 2 des Rundfunkstaatsvertrags.
-    Als verantwortliche Person ist dort genannt:
+    Der Verweis meint Paragraf 55, Absatz 2 im Rundfunk-Staatsvertrag.
+    Für die Inhalte dieser Website ist verantwortlich:
 
     **Christian Keßen**\
     Graf-Bernadotte-Str. 4\
@@ -98,9 +98,9 @@ easy:
 
     IBAN ist die internationale Kontonummer.
     BIC ist die internationale Kennung der Bank.
-    Mit diesen Angaben lässt sich das Konto zuordnen.
+    Mit diesen Angaben findet die Bank das richtige Konto.
 
-    e.G. bedeutet: eingetragene Genossenschaft.
+    eG bedeutet: eingetragene Genossenschaft.
     Bei einer Genossenschaft tragen die Mitglieder gemeinsam das Unternehmen.
 ---
 

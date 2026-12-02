@@ -159,7 +159,8 @@
             save(keys[name], stored);
             render();
             if (name === "language") updateAnchor(false, true);
-            status.textContent = message;
+            // A pair holds the standard and the easy wording; the language after the change decides.
+            status.textContent = Array.isArray(message) ? message[preferences.language === "easy" ? 1 : 0] : message;
         }
 
         toggle.addEventListener("click", function () { setPanel(panel.hidden, false); });
@@ -188,20 +189,20 @@
             button.addEventListener("click", function () {
                 const name = button.dataset.togglePreference;
                 if (name === "language") change(name, preferences.language === "easy" ? "standard" : "easy", preferences.language === "easy" ? "Originaltext eingeschaltet." : "Leichte Sprache eingeschaltet.");
-                else if (name === "font") change(name, preferences.font === "dys" ? "std" : "dys", preferences.font === "dys" ? "Standardschrift eingeschaltet." : "OpenDyslexic eingeschaltet.");
+                else if (name === "font") change(name, preferences.font === "dys" ? "std" : "dys", preferences.font === "dys" ? ["Standardschrift eingeschaltet.", "Normale Schrift eingeschaltet."] : ["OpenDyslexic eingeschaltet.", "Lesefreundliche Schrift eingeschaltet."]);
                 else {
                     const messages = {
                         contrast: ["Normaler Kontrast eingeschaltet.", "Hoher Kontrast eingeschaltet."],
-                        motion: ["Bewegungen folgen wieder der Systemeinstellung.", "Animationen sind ausgeschaltet."],
-                        links: ["Zusätzliche Link-Hervorhebung ausgeschaltet.", "Links werden zusätzlich hervorgehoben."],
-                        livePaused: ["Live-Anzeigen werden wieder aktualisiert.", "Live-Anzeigen sind pausiert. Angezeigte Werte können veraltet sein."]
+                        motion: [["Bewegungen folgen wieder der Systemeinstellung.", "Die Website richtet sich wieder nach deinem Gerät."], "Animationen sind ausgeschaltet."],
+                        links: [["Zusätzliche Link-Hervorhebung ausgeschaltet.", "Links hervorheben ist aus."], ["Links werden zusätzlich hervorgehoben.", "Links hervorheben ist an."]],
+                        livePaused: [["Live-Anzeigen werden wieder aktualisiert.", "Die Live-Anzeigen laufen wieder."], ["Live-Anzeigen sind pausiert. Angezeigte Werte können veraltet sein.", "Die Live-Anzeigen sind pausiert. Die Werte können alt sein."]]
                     };
                     if (messages[name]) change(name, !preferences[name], messages[name][preferences[name] ? 0 : 1]);
                 }
             });
         });
-        down.addEventListener("click", function () { change("size", Math.max(100, preferences.size - 25), "Schrift verkleinert."); });
-        up.addEventListener("click", function () { change("size", Math.min(150, preferences.size + 25), "Schrift vergrößert."); });
+        down.addEventListener("click", function () { change("size", Math.max(100, preferences.size - 25), ["Schrift verkleinert.", "Die Schrift ist jetzt kleiner."]); });
+        up.addEventListener("click", function () { change("size", Math.min(150, preferences.size + 25), ["Schrift vergrößert.", "Die Schrift ist jetzt größer."]); });
         document.querySelectorAll("[data-set-language]").forEach(function (button) {
             button.addEventListener("click", function () {
                 change("language", "standard", "Originaltext eingeschaltet.");

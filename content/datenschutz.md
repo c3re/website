@@ -22,9 +22,9 @@ easy:
 
     Wir richten uns nach diesen Gesetzen:
 
-    - Bundesdatenschutzgesetz.
+    - Bundes-Datenschutz-Gesetz.
       Die Abkürzung ist BDSG.
-    - Datenschutzgrundverordnung.
+    - Datenschutz-Grund-Verordnung.
       Die Abkürzung ist DSGVO.
 
     Diese Gesetze regeln den Schutz persönlicher Daten.
@@ -37,7 +37,7 @@ easy:
     Das ist ein Computer, der die Website bereitstellt.
 
     Du besuchst die Website mit einem Browser.
-    Der Browser ist ein Programm für Internetseiten.
+    Der Browser ist dein Programm für Internet-Seiten.
     Er fragt den Web-Server nach den Daten für die Seite.
 
     Der Web-Server schreibt dabei automatisch ein Protokoll.
@@ -48,34 +48,34 @@ easy:
     - Welchen Browser nutzt du?
       Welche Version nutzt du?
       Die Version sagt, welche Ausgabe des Programms du hast.
-    - Welches Betriebssystem hat dein Gerät?
-      Das Betriebssystem sind die grundlegenden Programme auf deinem Gerät.
+    - Welches Betriebs-System hat dein Gerät?
+      Das Betriebs-System sind die grundlegenden Programme auf deinem Gerät.
     - Welche Seite hast du vorher besucht?
       Diese Angabe heißt Referrer URL.
-      URL ist ein anderes Wort für Internetadresse.
+      URL ist ein anderes Wort für Internet-Adresse.
     - Welche IP-Adresse hat dein Gerät?
       Das ist die Adresse für den Austausch von Daten im Internet.
-    - An welchem Datum kam die Anfrage?
-      Zu welcher Uhrzeit kam sie?
+    - An welchem Datum ist die Anfrage gekommen?
+      Zu welcher Uhrzeit ist sie gekommen?
     - Welche Datei hat dein Browser angefordert?
-      Gespeichert werden der Dateiname und die Internetadresse der Datei.
+      Der Web-Server speichert den Namen und die Internet-Adresse von der Datei.
 
-    Diese Daten lassen sich keiner bestimmten Person zuordnen.
+    Aus diesen Daten kann niemand eine bestimmte Person erkennen.
     Wir sammeln sie nur für statistische Auswertungen.
-    Das können zum Beispiel Zählungen von Seitenaufrufen sein.
+    Statistik heißt: Dinge zählen und die Zahlen vergleichen.
 
     Wir geben die Protokolldaten nicht an andere weiter.
     Das gilt für geschäftliche Zwecke.
     Das gilt auch für andere Zwecke.
 
-    ## 2. So nutzen wir persönliche Angaben
+    ## 2. So nutzen wir persönliche Daten {#2-so-nutzen-wir-persönliche-angaben}
 
-    Du kannst uns freiwillig persönliche Angaben mitteilen.
+    Du kannst uns freiwillig persönliche Daten mitteilen.
     Zum Beispiel, wenn du uns eine Frage schickst.
-    Wir erfassen oder verarbeiten persönliche Angaben nur dann.
+    Nur dann erfassen oder verarbeiten wir persönliche Daten.
 
     Du hast uns erlaubt, deine persönlichen Daten zu speichern?
-    Dann kannst du diese Erlaubnis schriftlich zurücknehmen.
+    Dann kannst du diese Erlaubnis jederzeit schriftlich zurücknehmen.
     Das geht zum Beispiel mit einer E-Mail.
 
     Die Rücknahme gilt sofort.
@@ -93,8 +93,8 @@ easy:
     - Speichert ihr persönliche Daten über mich?
     - Welche Daten sind das?
 
-    Das kannst du nach geltendem Recht tun.
-    Wir antworten dir darauf umgehend.
+    Die Gesetze geben dir dieses Recht.
+    Wir antworten dir so schnell wie möglich.
 
     ## 4. So schützen wir deine Daten
 
@@ -124,7 +124,8 @@ easy:
     - Wie nutzen wir diese Daten?
     - Wie geben wir diese Daten weiter?
 
-    Wer die Website nutzt, erklärt sich mit diesen Datenschutzregeln einverstanden.
+    Du nutzt die Website?
+    Dann bist du mit diesen Regeln zum Datenschutz einverstanden.
 
     ## Fragen zum Datenschutz
 

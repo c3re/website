@@ -60,7 +60,48 @@ eigenmächtig redaktionell korrigiert.
 `easy.title`, `easy.summary` und `easy.content` sind **redaktionell prüfen**.
 Die Fassungen sind als Entwürfe gekennzeichnet und noch nicht durch eine Prüfgruppe
 geprüft. Es wird keine DIN-konforme oder zertifizierte Leichte Sprache behauptet.
+Im Panel steht direkt unter dem Schalter „Leichte Sprache“ der Hinweis „Die Texte
+können noch Fehler haben.“ Der Schalter verweist mit `aria-describedby` darauf,
+damit auch Screenreader den Hinweis ansagen.
+Auch die Hinweise im Panel und die Statusmeldungen haben eine leichte Fassung:
+feste Texte über `partials/text.html`, Meldungen in `preferences.js` als Paar
+aus normalem und leichtem Wortlaut, Hinweise zu Aufnahmen über `wording()` in `audio.js`.
 Die normale Fassung erhält keine aus den Vereinfachungen übernommenen Erklärungen.
+
+### Schreibregeln der leichten Fassung
+
+Stand 02.12.2026, nach der Durchsicht aller Entwürfe. Die Regeln beschreiben, wie
+die Texte heute geschrieben sind. Sie ersetzen keine Prüfung durch eine Prüfgruppe.
+
+- Anrede ist „du“. Ein Satz steht in einer Zeile und hat höchstens 12 Wörter.
+- Zusammengesetzte Hauptwörter ab 15 Buchstaben bekommen einen Bindestrich
+  („Mitglieder-Versammlung“). Kürzere nur, wenn dasselbe Grundwort an anderer Stelle
+  schon getrennt ist („Betriebs-System“, „Register-Nummer“).
+- Nicht getrennt werden Eigennamen, wörtliche Zitate, Namen von Schaltern und Seiten,
+  Link-Ziele und Anker.
+- Zahlen stehen als Ziffern. Sätze stehen im Aktiv, ohne „man“ und ohne „lässt sich“.
+- Vergangenes steht im Perfekt. Ausnahmen sind „war“, „hatte“ und Modalverben.
+- Dieselbe Sache heißt überall gleich: „Hackerhütte“, „persönliche Daten“,
+  „Live-Anzeigen“. Der Browser ist überall mit demselben Satz erklärt.
+- Menü und Footer nennen diese Seiten so wie ihr `easy.title`: Philosophie
+  („Das ist uns wichtig“), Impressum und Datenschutz. Noch nicht angeglichen sind
+  Start/Startseite, Codeweek und die Unvereinbarkeitserklärung.
+- Knöpfe im Panel stehen mit ihrem Namen in Anführungszeichen.
+- Ändert sich der Wortlaut einer Überschrift, behält sie ihren Anker über `{#…}`.
+- Das Menü reserviert die Breite beider Sprachfassungen. Ein längerer leichter Name
+  verbreitert es also auch in der normalen Ansicht. Mit „Das ist uns wichtig“ sind
+  bei 960 px noch 30 px frei. Ein zweiter langer Name bricht die Kopfzeile dort um.
+
+Die leichte Fassung der Unvereinbarkeitserklärung enthält Worterklärungen, die im
+beschlossenen Text nicht stehen: humanistisch, moralisch, Rassismus, rechte Gewalt,
+verharmlosen, extremistische Ideen. Sie sind bewusst als reine Worterklärungen
+gehalten. Ihr Wortlaut braucht die Freigabe des Vereins.
+
+Offen ist auch der Name dieser Seite. Menü und Footer nennen sie „Erklärung gegen
+Rechts“, die Seite selbst heißt „Was nicht zu unserem Verein passt“. Der beschlossene
+Text nennt Rassismus, die Verharmlosung rechter Gewalt und extremistisches
+Gedankengut. Welcher Name gilt, entscheidet der Verein. Der Seitentitel passt wegen
+seiner Länge nicht zusätzlich ins Menü.
 Für den ausdrücklich gewünschten Betrieb ohne Cookie-Banner ergänzt das Theme
 separate technische Datenschutzhinweise; der ursprüngliche Markdown-Textkörper bleibt erhalten.
 
@@ -164,6 +205,12 @@ Aktuelle Zahlen und Grenzen stehen in [BERICHT.md](BERICHT.md).
   WCAG-2.2-AA-Konformitätsaussage allein aufgrund automatisierter Tests.
 - Redaktionelle und gegebenenfalls rechtliche Prüfung der Leichte-Sprache-Entwürfe,
   insbesondere Impressum und Datenschutz; Prüfung durch die Zielgruppe.
+- Freigabe der leichten Unvereinbarkeitserklärung durch den Verein, siehe
+  „Schreibregeln der leichten Fassung“.
+- Inhalte, die nur der Verein liefern kann und die deshalb unverändert sind: der
+  Codeweek-Termin („für 2025 geplant“), die Rechtsverweise im Impressum (§ 5 TMG,
+  § 55 Abs. 2 RStV), Abschnitt 3 der Datenschutzerklärung (Überschrift nennt Änderung
+  und Löschung, der Text nur die Auskunft) und die öffentliche Seite `/test/`.
 - Weitere passende Audiodateien für die übrigen Seiten und Leichte Sprache.
 - PDF-Prüfung sowie reale Screenreader- und Browser-Zoom-Tests. Die CI ist konfiguriert,
   muss nach einem späteren Push auch auf GitHub durchlaufen.

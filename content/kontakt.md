@@ -28,8 +28,8 @@ easy:
     45659 Recklinghausen
 
     Auf der Website gibt es eine Anzeige zur Öffnung.
-    Sie zeigt: Ist die Hackerhütte gerade offen oder geschlossen?
-    Die Anzeige heißt Space-Status.
+    Sie zeigt: Ist die Hackerhütte gerade offen oder zu?
+    Die Anzeige steht oben auf der Seite.
 
     ## So erreichst du uns {#kontakt}
 
@@ -43,10 +43,10 @@ easy:
 
     ## Der Weg zur Hackerhütte {#anreise}
 
-    Die Hackerhütte liegt an der Kreuzung von zwei Straßen:
+    Die Hackerhütte liegt an der Kreuzung von 2 Straßen:
 
-    - der Bundesstraße B225;
-    - der Autobahn A43.
+    - Bundesstraße B225
+    - Autobahn A43
 
     ### Mit dem Auto {#anreise-mit-dem-pkw}
 
@@ -95,7 +95,7 @@ easy:
     Vom Hauptbahnhof Recklinghausen dauert die Busfahrt etwa **7 Minuten**.
 
     Du suchst eine passende Verbindung?
-    Nutze die [Fahrplanauskunft des VRR](https://www.vrr.de/fahrplan-mobilitaet/fahrplanauskunft/app/trip?formik=destination%3Dde%253A05562%253A3574&lng=de&trip=multiModalitySelected%3Dpt).
+    Nutze die [Fahrplan-Auskunft des VRR](https://www.vrr.de/fahrplan-mobilitaet/fahrplanauskunft/app/trip?formik=destination%3Dde%253A05562%253A3574&lng=de&trip=multiModalitySelected%3Dpt).
     VRR bedeutet: Verkehrsverbund Rhein-Ruhr.
 
     ### Karten und andere Angaben zum Ort {#anreise-für-individualisten}
@@ -111,13 +111,13 @@ easy:
     N bedeutet Norden.
     E bedeutet Osten.
 
-    Die Koordinaten für unsere Hütte stehen hier in zwei Schreibweisen:
+    Die Koordinaten für die Hackerhütte stehen hier in 2 Schreibweisen:
 
     - Dezimalgrad: N 51.62435 E 7.169125
     - Grad Minuten: N 51° 37.461000 E 7° 10.147500
 
     Es gibt auch den Dienst What 3 Words.
-    Der Dienst bezeichnet einen Ort mit drei Wörtern.
+    Der Dienst bezeichnet einen Ort mit 3 Wörtern.
     Für unseren Ort sind das diese Wörter:
 
     `erprobt.gedöns.voll`

@@ -11,6 +11,10 @@ document.addEventListener("DOMContentLoaded", function () {
     let language = "";
     let token = 0;
 
+    function wording(standard, easy) {
+        return document.documentElement.dataset.language === "easy" ? easy : standard;
+    }
+
     function time(value) {
         if (!Number.isFinite(value)) return "0:00";
         return Math.floor(value / 60) + ":" + String(Math.floor(value % 60)).padStart(2, "0");
@@ -57,7 +61,7 @@ document.addEventListener("DOMContentLoaded", function () {
             audio.load();
         }
         start.disabled = !source;
-        note.textContent = source ? "" : "Die Audiodatei für diese Sprachfassung wird später ergänzt.";
+        note.textContent = source ? "" : wording("Die Audiodatei für diese Sprachfassung wird später ergänzt.", "Für diesen Text gibt es noch keine Aufnahme.");
         note.hidden = Boolean(source);
     }
 
@@ -75,7 +79,7 @@ document.addEventListener("DOMContentLoaded", function () {
         } catch (error) {
             if (current !== token) return;
             stop();
-            note.textContent = "Die Audiodatei konnte nicht abgespielt werden. Bitte versuche es erneut.";
+            note.textContent = wording("Die Audiodatei konnte nicht abgespielt werden. Bitte versuche es erneut.", "Die Aufnahme startet nicht. Bitte versuche es noch einmal.");
             note.hidden = false;
             document.getElementById("preferences-status").textContent = note.textContent;
         }
@@ -94,7 +98,7 @@ document.addEventListener("DOMContentLoaded", function () {
     audio.addEventListener("error", function () {
         if (!audio.getAttribute("src")) return;
         stop();
-        note.textContent = "Die Audiodatei ist gerade nicht verfügbar.";
+        note.textContent = wording("Die Audiodatei ist gerade nicht verfügbar.", "Wir können die Aufnahme gerade nicht laden.");
         note.hidden = false;
         document.getElementById("preferences-status").textContent = note.textContent;
     });

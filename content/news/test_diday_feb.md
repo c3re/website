@@ -11,66 +11,66 @@ description: ""
 thumbnail: '/img/251218-Kommunikation-_DIDAY2.jpg'
 easy:
   title: "Unser erster Tag für digitale Unabhängigkeit"
-  summary: "Am 1. Februar haben Gäste bei uns Linux ausprobiert. Linux ist ein Betriebssystem für Computer."
+  summary: "Am 1. Februar haben Gäste bei uns Linux ausprobiert. Linux ist ein Betriebs-System für Computer."
   draft: true
   content: |
     ![DI-Day](/img/251218-Kommunikation-_DIDAY2.jpg)
 
     Am **1. Februar** war unser erster [DI-Day](di.day).
-    Er fand in der Hackerhütte statt.
+    Er war in der Hackerhütte.
 
     DI-Day ist die Abkürzung für Digital Independence Day.
     Das ist Englisch.
     Es bedeutet: Tag der digitalen Unabhängigkeit.
 
-    ## Wir haben andere Betriebssysteme ausprobiert
+    ## Wir haben andere Betriebs-Systeme ausprobiert {#wir-haben-andere-betriebssysteme-ausprobiert}
 
-    Unser Thema hieß: „Alternative Betriebssysteme“.
+    Unser Thema war: „Alternative Betriebssysteme“.
     Alternative bedeutet hier: eine andere Möglichkeit.
 
-    Ein Computer braucht ein Betriebssystem.
+    Ein Computer braucht ein Betriebs-System.
     Das sind die grundlegenden Programme auf dem Computer.
     Sie sorgen dafür, dass der Computer arbeiten kann.
-    Windows und Linux sind Betriebssysteme.
+    Windows und Linux sind Betriebs-Systeme.
 
-    Viele Menschen kamen zu uns.
-    Einige kamen aus dem Umfeld des Chaos Computer Clubs.
-    Viele andere kamen aus der Umgebung.
+    Viele Menschen sind zu uns gekommen.
+    Einige sind aus dem Umfeld des Chaos Computer Clubs gekommen.
+    Viele andere sind aus der Umgebung gekommen.
 
     Die Hackerhütte war voll.
     Daran haben wir gemerkt: Das Thema ist vielen Menschen wichtig.
 
     ## Linux auf dem eigenen Gerät
 
-    Es gab Kaffee und Kuchen.
-    Die Gäste konnten verschiedene Linuxdistributionen ansehen.
+    Wir hatten Kaffee und Kuchen.
+    Die Gäste konnten verschiedene Linux-Distributionen ansehen.
     Sie konnten diese auch gleich ausprobieren.
 
-    Eine Linuxdistribution enthält Linux und weitere Programme.
+    Eine Linux-Distribution enthält Linux und weitere Programme.
     Diese Programme sind zusammen für die Nutzung vorbereitet.
 
     Einige Gäste haben Linux auf ihren eigenen Geräten eingerichtet.
     Das Einrichten heißt: Installieren.
     Die Installation hat bei diesen Gästen geklappt.
 
-    ## Computerspiele mit Linux
+    ## Computer-Spiele mit Linux {#computerspiele-mit-linux}
 
     Wir haben auch Linux-Nobara vorgestellt.
-    Das ist eine Linuxdistribution für Computerspiele.
-    Computerspielen heißt auf Englisch Gaming.
+    Das ist eine Linux-Distribution für Computer-Spiele.
+    Am Computer spielen heißt auf Englisch: Gaming.
 
     Die Gäste konnten sehen, was Linux-Nobara kann.
-    Linux ist auch für Computerspiele besser geworden.
+    Linux ist auch für Computer-Spiele besser geworden.
     Es bietet hier eine andere Möglichkeit neben Windows.
 
     ## Ein Vortrag zum Schluss
 
-    Zum Abschluss gab es einen Vortrag über Big Tech.
+    Zum Abschluss haben wir einen Vortrag über Big Tech gehört.
     Big Tech ist ein englischer Begriff.
     Er bezeichnet sehr große Unternehmen für Technik.
 
-    Im Vortrag ging es um diese Unternehmen.
-    Es ging auch um die Probleme, die mit ihnen verbunden sind.
+    Der Vortrag hat von diesen Unternehmen erzählt.
+    Er hat auch von den Problemen mit diesen Unternehmen erzählt.
 
     **Tschüss, Windows!**
 ---
