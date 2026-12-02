@@ -10,8 +10,10 @@
         {{ with $version.content }}
             {{ $markdown := . }}
             {{ if eq $language "easy" }}
-                {{/* Preserve the short, deliberately separated lines of the draft. */}}
-                {{ $markdown = replaceRE `([^\n])\n` "$1  \n" $markdown }}
+                {{/* Preserve the short, deliberately separated lines of the draft.
+                     A line that already ends in a Markdown backslash break stays
+                     untouched; trailing spaces would turn the backslash into text. */}}
+                {{ $markdown = replaceRE `([^\n\\])\n` "$1  \n" $markdown }}
             {{ end }}
             {{ $content := $.RenderString (dict "display" "block") $markdown }}
             {{ $content = replaceRE `id="([^"]+)"` (printf `id="%s-$1"` $language) $content }}
