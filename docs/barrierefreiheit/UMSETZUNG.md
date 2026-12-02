@@ -60,9 +60,9 @@ eigenmächtig redaktionell korrigiert.
 `easy.title`, `easy.summary` und `easy.content` sind **redaktionell prüfen**.
 Die Fassungen sind als Entwürfe gekennzeichnet und noch nicht durch eine Prüfgruppe
 geprüft. Es wird keine DIN-konforme oder zertifizierte Leichte Sprache behauptet.
-Im Panel steht direkt unter dem Schalter „Leichte Sprache“ der Hinweis „Entwurf:
-Die Texte können noch Fehler haben.“ Der Schalter verweist mit `aria-describedby`
-darauf, damit auch Screenreader den Hinweis ansagen.
+Im Panel steht direkt unter dem Schalter „Leichte Sprache“ der Hinweis „Die Texte
+können noch Fehler haben.“ Der Schalter verweist mit `aria-describedby` darauf,
+damit auch Screenreader den Hinweis ansagen.
 Die normale Fassung erhält keine aus den Vereinfachungen übernommenen Erklärungen.
 Für den ausdrücklich gewünschten Betrieb ohne Cookie-Banner ergänzt das Theme
 separate technische Datenschutzhinweise; der ursprüngliche Markdown-Textkörper bleibt erhalten.

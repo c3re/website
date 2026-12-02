@@ -57,12 +57,12 @@ test("settings work with blocked storage", async ({ page }) => {
     await expect(page.locator("html")).toHaveAttribute("data-language", "easy");
 });
 
-test("easy-language switch carries the draft note", async ({ page }) => {
+test("easy-language switch carries the note about possible errors", async ({ page }) => {
     await mockServices(page);
     await page.goto("/");
     await page.locator("#a11y-toggle").click();
     await expect(page.locator("#easy-language-note")).toBeVisible();
-    await expect(page.locator("#easy-language")).toHaveAccessibleDescription("Entwurf: Die Texte können noch Fehler haben.");
+    await expect(page.locator("#easy-language")).toHaveAccessibleDescription("Die Texte können noch Fehler haben.");
 });
 
 test("easy text shows no stray backslashes or spaces before punctuation", async ({ page }) => {

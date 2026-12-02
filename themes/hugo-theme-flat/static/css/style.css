@@ -1029,7 +1029,7 @@ svg.a11y-icon {
   line-height: 1.5;
 }
 
-/* The draft note belongs to the switch above it. */
+/* The note belongs to the switch above it. */
 #easy-language-note {
   margin-top: -3px;
   text-wrap: balance;
