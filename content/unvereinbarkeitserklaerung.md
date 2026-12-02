@@ -149,7 +149,7 @@ easy:
     Wir wollten unsere Haltung deutlich sagen.
 
     Unsere Mitgliederversammlung hat die Erklärung beschlossen.
-    Das war am **21.03.2026 in Recklinghausen**.
+    Das war am **21. März 2026 in Recklinghausen**.
 ---
 
 Im Jahr 2005 hat der Chaos Computer Club e.V. die Erklärung [Farbe bekennen gegen Rechts](https://www.ccc.de/de/updates/2005/unvereinbarkeitserklaerung) veröffentlicht und durch die CCC e.V. Mitgliederversammlung 2025 [aktualisiert](https://www.ccc.de/de/club/unvereinbarkeitserklaerung-des-ccc).

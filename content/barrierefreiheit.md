@@ -15,12 +15,17 @@ easy:
     Am rechten Rand ist ein Knopf für die Barrierefreiheit.
     Damit öffnest du die Einstellungen.
 
-    - Du kannst Leichte Sprache einschalten. Diese Texte sind Entwürfe. Eine Prüfgruppe hat sie noch nicht geprüft.
+    - Du kannst Leichte Sprache einschalten.
+      Diese Texte sind Entwürfe.
+      Eine Prüfgruppe hat sie noch nicht geprüft.
     - Du kannst die Schrift größer machen: 100, 125 oder 150 Prozent.
-    - Du kannst einen hohen Kontrast einschalten. Dann sind die Farben deutlicher zu unterscheiden.
+    - Du kannst einen hohen Kontrast einschalten.
+      Dann sind die Farben deutlicher zu unterscheiden.
     - Du kannst die Schrift OpenDyslexic auswählen.
     - Unter „Weitere Hilfen“ kannst du Animationen ausschalten, Links hervorheben und aktuelle Anzeigen pausieren.
-    - Manche Seiten haben eine Aufnahme zum Anhören. Der Knopf „Seite vorlesen“ startet sie. Die Leiste oben enthält Pause, Stopp und das Tempo.
+    - Manche Seiten haben eine Aufnahme zum Anhören.
+      Der Knopf „Seite vorlesen“ startet sie.
+      Die Leiste oben enthält Pause, Stopp und das Tempo.
 
     Die Auswahl bleibt nur in deinem Browser gespeichert.
     Der Browser ist das Programm, mit dem du diese Website öffnest.
