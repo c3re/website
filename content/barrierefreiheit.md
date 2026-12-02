@@ -24,7 +24,7 @@ easy:
     - Du kannst einen hohen Kontrast einschalten.
       Dann erkennst du die Farben besser.
     - Du kannst die Schrift OpenDyslexic auswählen.
-    - Unter „Weitere Hilfen“ findest du diese Schalter:
+    - Unter „Weitere Hilfen“ findest du diese Knöpfe:
       „Animationen aus“, „Links hervorheben“ und „Live-Anzeigen pausieren“.
       Live-Anzeigen zeigen aktuelle Werte.
       Zum Beispiel: Ist die Hackerhütte gerade offen?

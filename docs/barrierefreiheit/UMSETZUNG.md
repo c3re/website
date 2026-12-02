@@ -83,18 +83,25 @@ die Texte heute geschrieben sind. Sie ersetzen keine Prüfung durch eine Prüfgr
 - Vergangenes steht im Perfekt. Ausnahmen sind „war“, „hatte“ und Modalverben.
 - Dieselbe Sache heißt überall gleich: „Hackerhütte“, „persönliche Daten“,
   „Live-Anzeigen“. Der Browser ist überall mit demselben Satz erklärt.
-- Menü und Footer nennen eine Seite so wie ihr `easy.title`. Schalter stehen mit
-  ihrem Namen aus dem Panel in Anführungszeichen.
+- Menü und Footer nennen diese Seiten so wie ihr `easy.title`: Philosophie
+  („Das ist uns wichtig“), Impressum und Datenschutz. Noch nicht angeglichen sind
+  Start/Startseite, Codeweek und die Unvereinbarkeitserklärung.
+- Knöpfe im Panel stehen mit ihrem Namen in Anführungszeichen.
 - Ändert sich der Wortlaut einer Überschrift, behält sie ihren Anker über `{#…}`.
 - Das Menü reserviert die Breite beider Sprachfassungen. Ein längerer leichter Name
-  verbreitert es also auch in der normalen Ansicht. Bei 960 px ist noch Platz für
-  einen Namen in der Länge von „Das ist uns wichtig“, nicht für zwei lange Namen.
+  verbreitert es also auch in der normalen Ansicht. Mit „Das ist uns wichtig“ sind
+  bei 960 px noch 30 px frei. Ein zweiter langer Name bricht die Kopfzeile dort um.
 
 Die leichte Fassung der Unvereinbarkeitserklärung enthält Worterklärungen, die im
 beschlossenen Text nicht stehen: humanistisch, moralisch, Rassismus, rechte Gewalt,
 verharmlosen, extremistische Ideen. Sie sind bewusst als reine Worterklärungen
-gehalten. Ihr Wortlaut und der Titel „Erklärung gegen Rechts“ brauchen die Freigabe
-des Vereins.
+gehalten. Ihr Wortlaut braucht die Freigabe des Vereins.
+
+Offen ist auch der Name dieser Seite. Menü und Footer nennen sie „Erklärung gegen
+Rechts“, die Seite selbst heißt „Was nicht zu unserem Verein passt“. Der beschlossene
+Text nennt Rassismus, die Verharmlosung rechter Gewalt und extremistisches
+Gedankengut. Welcher Name gilt, entscheidet der Verein. Der Seitentitel passt wegen
+seiner Länge nicht zusätzlich ins Menü.
 Für den ausdrücklich gewünschten Betrieb ohne Cookie-Banner ergänzt das Theme
 separate technische Datenschutzhinweise; der ursprüngliche Markdown-Textkörper bleibt erhalten.
 

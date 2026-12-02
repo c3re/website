@@ -92,7 +92,7 @@ url = "/dl/Satzung.pdf"
 
 [[params.footer_rows.items]]
 name = "Beitragsordnung"
-simple = "Regeln für Mitgliedsbeiträge"
+simple = "Regeln für Mitglieds-Beiträge"
 url = "/dl/Beitragsordnung.pdf"
 
 [[params.footer_rows.items]]
