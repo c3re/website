@@ -74,9 +74,9 @@ easy:
     Das sind politische Fragen zum Internet.
     Zum Beispiel: Welche Rechte haben wir im Internet?
 
-    Wie wir zu unseren Räumen kamen, klingt wie der Anfang eines Witzes:
-    „Ein Punker und ein Elektroingenieur kommen in eine Bar …“
-    Ein Elektroingenieur arbeitet zum Beispiel an elektrischen Geräten.
+    Die Geschichte von unseren Räumen klingt wie der Anfang von einem Witz:
+    „Ein Punker und ein Elektro-Ingenieur kommen in eine Bar …“
+    Ein Elektro-Ingenieur arbeitet zum Beispiel an elektrischen Geräten.
 
     Heute haben wir eigene Räume in der [Hackerhütte](https://wiki.c3re.de/de/Chaostreff-Hackerhuette-c3RE/Hackerspace).
     Solche Räume heißen auch Hackerspace.

@@ -16,7 +16,7 @@ easy:
     Unser Verein heißt c3RE e.V./Chaostreff Recklinghausen.
     e.V. bedeutet: eingetragener Verein.
 
-    Wir haben eine Unvereinbarkeitserklärung beschlossen.
+    Wir haben eine Unvereinbarkeits-Erklärung beschlossen.
     Unvereinbar bedeutet: Das passt nicht zusammen.
     Die Erklärung sagt, was nicht zu einer Mitgliedschaft passt.
 
@@ -40,7 +40,7 @@ easy:
     ## Unsere Ziele
 
     Menschen sollen Zugang zu Informationen haben.
-    Das heißt: Informationsfreiheit.
+    Das heißt: Informations-Freiheit.
     Dafür setzen wir uns auch über Ländergrenzen hinweg ein.
 
     Wir fördern den kritischen Umgang mit elektronischen Medien.
@@ -54,38 +54,39 @@ easy:
     Wir wollen helfen, diese zu erkennen.
 
     Wir unterstützen freie Technologien.
-    Das ist Technik, die Menschen frei nutzen und weiterentwickeln können.
+    Menschen können diese Technik frei nutzen.
+    Sie können die Technik auch verbessern.
     Wir wollen diese Technik verbreiten.
 
     Wir unterstützen auch freie Standards.
     Standards sind gemeinsame technische Regeln.
-    Sie helfen zum Beispiel, damit Geräte zusammenarbeiten.
+    Mit diesen Regeln passen verschiedene Geräte zusammen.
     Freie Standards sind offen zugänglich.
 
     Wir teilen Wissen über die Entwicklung dieser Technik.
-    Bei Fragen zu Technik vertreten wir die Zivilgesellschaft.
-    Zivilgesellschaft sind Menschen, Vereine und Gruppen.
+    Bei Fragen zu Technik sehen wir uns als Vertreter der Zivil-Gesellschaft.
+    Zivil-Gesellschaft sind Menschen, Vereine und Gruppen.
     Sie engagieren sich selbst für die Gesellschaft.
     Sie gehören nicht zum Staat und nicht zu Firmen.
 
     ## Diese Vorstellungen lehnen wir ab
 
-    Uns sind die Würde der Menschen und ein gutes Zusammenleben wichtig.
-    Wir wollen verantwortlich miteinander umgehen.
-    Das sind unsere humanistischen und moralischen Grundsätze.
+    Uns verbinden als Verein humanistische und moralische Grundsätze.
+    Humanistisch bedeutet: Der Mensch und seine Würde stehen im Mittelpunkt.
+    Moralisch bedeutet: Es geht um gutes und richtiges Handeln.
 
     Manche Menschen wollen unser Zusammenleben zerstören.
     Sie wollen eine Gesellschaft mit diesen Eigenschaften:
 
     - Spaltung.
-      Menschen werden gegeneinander aufgebracht.
+      Jemand bringt Menschen gegeneinander auf.
     - Chauvinismus.
       Menschen halten die eigene Gruppe für besser als andere.
       Sie werten andere Gruppen ab.
     - Ausgrenzung.
-      Menschen werden aus der Gemeinschaft ausgeschlossen.
+      Jemand schließt Menschen aus der Gemeinschaft aus.
     - Bespitzelung.
-      Menschen werden heimlich überwacht.
+      Jemand überwacht Menschen heimlich.
     - Nationalismus.
       Menschen stellen die eigene Nation über andere Nationen.
 
@@ -94,14 +95,15 @@ easy:
     ## Diese Dinge passen nicht zu einer Mitgliedschaft
 
     **Rassismus ist bei uns nicht akzeptabel.**
-    Rassismus bedeutet: Menschen werden abgewertet oder schlechter behandelt.
+    Rassismus bedeutet: Jemand wertet Menschen ab oder behandelt sie schlechter.
     Zum Beispiel wegen ihrer Hautfarbe.
-    Oder wegen der Herkunft, die andere ihnen zuschreiben.
+    Oder wegen ihrer Herkunft.
     Rassismus vertreten oder verbreiten passt nicht zu unserem Verein.
 
     **Rechte Gewalt verharmlosen ist bei uns nicht akzeptabel.**
-    Rechte Gewalt entsteht aus einer rechten, menschenfeindlichen Haltung.
-    Verharmlosen bedeutet: So tun, als sei diese Gewalt weniger schlimm.
+    Rechts meint hier eine politische Richtung.
+    Rechte Gewalt ist Gewalt aus dieser politischen Richtung.
+    Verharmlosen bedeutet: Jemand sagt, die Gewalt ist nicht so schlimm.
     Das gilt für rechte Gewalt in der Vergangenheit.
     Das gilt auch für rechte Gewalt heute.
 
@@ -119,8 +121,8 @@ easy:
     Der kurze Name des Clubs ist CCC.
     Die Erklärung heißt [Farbe bekennen gegen Rechts](https://www.ccc.de/de/updates/2005/unvereinbarkeitserklaerung).
 
-    2025 hat die Mitgliederversammlung des CCC die Erklärung [aktualisiert](https://www.ccc.de/de/club/unvereinbarkeitserklaerung-des-ccc).
-    Eine Mitgliederversammlung ist ein Treffen der Vereinsmitglieder.
+    2025 hat die Mitglieder-Versammlung des CCC die Erklärung [aktualisiert](https://www.ccc.de/de/club/unvereinbarkeitserklaerung-des-ccc).
+    Eine Mitglieder-Versammlung ist ein Treffen der Vereins-Mitglieder.
     Dort treffen die Mitglieder Entscheidungen für den Verein.
 
     Unsere Erklärung baut auf den Erklärungen dieser Gruppen auf:
@@ -130,7 +132,7 @@ easy:
     - CCC Salzburg.
 
     Mit Menschen aus dem Umfeld des CCC teilen wir viele Werte.
-    Das gilt im deutschsprachigen Raum.
+    Das gilt in Ländern mit deutscher Sprache.
     Das gilt auch in anderen Ländern.
 
     Ein gemeinsamer Wert ist die [Hackerethik](https://www.ccc.de/hackerethik).
@@ -140,15 +142,15 @@ easy:
     Das ist Englisch für: Seid gut zueinander.
 
     Wir sagen auch: „private Daten schützen und öffentliche Daten nützen“.
-    Persönliche Informationen über Menschen sollen geschützt bleiben.
-    Informationen für die Öffentlichkeit sollen genutzt werden können.
+    Persönliche Daten von Menschen sollen geschützt bleiben.
+    Informationen für die Öffentlichkeit sollen alle nutzen können.
 
     Es gibt noch viele weitere Gemeinsamkeiten.
     Dazu gehört auch diese Erklärung.
     Die politischen Ereignisse der letzten Jahre waren ein Anlass dafür.
     Wir wollten unsere Haltung deutlich sagen.
 
-    Unsere Mitgliederversammlung hat die Erklärung beschlossen.
+    Unsere Mitglieder-Versammlung hat die Erklärung beschlossen.
     Das war am **21. März 2026 in Recklinghausen**.
 ---
 

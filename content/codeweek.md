@@ -31,8 +31,8 @@ easy:
 
     Wir bieten auch außerhalb der Codeweek Treffen für junge Menschen an.
     Diese Treffen heißen Workshops.
-    Bei einem Workshop lernt man zusammen.
-    Man probiert etwas selbst aus.
+    Bei einem Workshop lernen Menschen zusammen.
+    Sie probieren etwas selbst aus.
 
     Die Workshops haben keinen festen Zeitplan.
     Sie finden in unregelmäßigen Abständen statt.
@@ -41,7 +41,7 @@ easy:
 
     Unsere nächste Teilnahme an der Codeweek ist für **2025** geplant.
 
-    Informationen zu den einzelnen Veranstaltungen findest du zu gegebener Zeit auf [codeweek.c3re.de](https://codeweek.c3re.de).
+    Später findest du mehr Informationen auf [codeweek.c3re.de](https://codeweek.c3re.de).
 ---
 
 Bereits seit dem Jahr 2017 beteiligen wir uns an den europaweiten Aktionswochen der [EU CodeWeek](https://codeweek.eu) um Kinder und Jugendliche einen leichten Einstieg in die Welt der Programmierung zu bieten. Neben der EU CodeWeek finden in unregelmäßigen Abständen weitere Workshops, die speziell für jüngeres Publikum ausgerichtet sind statt. Informationen zu den jeweiligen Veranstaltungen findet man zu gegebener Zeit auf der Webseite [codeweek.c3re.de](https://codeweek.c3re.de). Die nächste Teilnahme ist für 2025 geplant.

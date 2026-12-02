@@ -5,14 +5,16 @@ easy:
   title: "Hilfen für diese Website"
   draft: true
   content: |
-    **Entwurf: Diese Angaben müssen noch geprüft werden.**
+    **Entwurf: Wir müssen diese Angaben noch prüfen.**
 
-    Wir wollen, dass möglichst viele Menschen diese Website nutzen können.
-    Wir arbeiten deshalb an der Barrierefreiheit.
+    Möglichst viele Menschen sollen diese Website nutzen können.
+    Deshalb soll die Website barrierefrei sein.
+    Barrierefrei heißt: Alle Menschen können die Website gut nutzen.
+    Wir arbeiten daran.
 
     ## Diese Hilfen gibt es
 
-    Am rechten Rand ist ein Knopf für die Barrierefreiheit.
+    Am rechten Rand ist der Knopf „Barrierefreiheit“.
     Damit öffnest du die Einstellungen.
 
     - Du kannst Leichte Sprache einschalten.
@@ -20,24 +22,30 @@ easy:
       Eine Prüfgruppe hat sie noch nicht geprüft.
     - Du kannst die Schrift größer machen: 100, 125 oder 150 Prozent.
     - Du kannst einen hohen Kontrast einschalten.
-      Dann sind die Farben deutlicher zu unterscheiden.
+      Dann erkennst du die Farben besser.
     - Du kannst die Schrift OpenDyslexic auswählen.
-    - Unter „Weitere Hilfen“ kannst du Animationen ausschalten, Links hervorheben und aktuelle Anzeigen pausieren.
+    - Unter „Weitere Hilfen“ findest du diese Schalter:
+      „Animationen aus“, „Links hervorheben“ und „Live-Anzeigen pausieren“.
+      Live-Anzeigen zeigen aktuelle Werte.
+      Zum Beispiel: Ist die Hackerhütte gerade offen?
     - Manche Seiten haben eine Aufnahme zum Anhören.
       Der Knopf „Seite vorlesen“ startet sie.
       Die Leiste oben enthält Pause, Stopp und das Tempo.
 
     Die Auswahl bleibt nur in deinem Browser gespeichert.
-    Der Browser ist das Programm, mit dem du diese Website öffnest.
+    Der Browser ist dein Programm für Internet-Seiten.
     Mit „Zurücksetzen“ stellst du die Lesehilfen zurück.
 
-    ## Das muss noch geprüft werden
+    ## Das müssen wir noch prüfen {#das-muss-noch-geprüft-werden}
 
     Wir behaupten nicht, dass die Website schon vollständig barrierefrei ist.
-    Prüfungen mit Menschen und mit Programmen zum Vorlesen des Bildschirms sind noch offen.
-    Die Texte in Leichter Sprache müssen noch geprüft werden.
-    Die PDF-Dateien müssen ebenfalls gesondert geprüft werden.
-    Für manche Seiten und Sprachfassungen fehlt noch eine Aufnahme.
+    Diese Prüfungen sind noch offen:
+    Prüfungen mit Menschen.
+    Prüfungen mit Vorlese-Programmen für den Bildschirm.
+    Eine Prüfgruppe muss die Texte in Leichter Sprache noch prüfen.
+    Wir müssen auch die PDF-Dateien noch prüfen.
+    Für manche Seiten fehlt noch eine Aufnahme.
+    Das gilt auch für die Texte in Leichter Sprache.
 
     ## Du hast ein Problem gefunden?
 
@@ -50,9 +58,10 @@ easy:
 
     ## Weitere Seiten
 
-    In der [Seitenübersicht](/seitenuebersicht/) findest du alle Seiten.
+    Unter [Alle Seiten](/seitenuebersicht/) findest du jede Seite von dieser Website.
     Angaben zum Verein stehen im [Impressum](/impressum/).
-    Informationen zum Datenschutz stehen in der [Datenschutzerklärung](/datenschutz/).
+    Du willst mehr zum Datenschutz wissen?
+    Lies die Seite [So gehen wir mit deinen Daten um](/datenschutz/).
 ---
 
 **Entwurf zur redaktionellen und rechtlichen Prüfung.**
