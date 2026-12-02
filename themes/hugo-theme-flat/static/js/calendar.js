@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const fragment = document.createDocumentFragment();
         const messages = {
             loading: text("Termine werden geladen...", "Wir laden die Termine..."),
-            http: text("Der Kalenderdienst meldet einen Fehler. Bitte den Kalender oben \u00f6ffnen.", "Die Termine konnten nicht geladen werden. Bitte nutze den Link zum Kalender oben."),
+            http: text("Der Kalenderdienst meldet einen Fehler. Bitte den Kalender oben \u00f6ffnen.", "Der Kalender meldet einen Fehler. Bitte nutze den Link zum Kalender oben."),
             timeout: text("Zeit\u00fcberschreitung beim Laden der Termine. Bitte den Kalender oben \u00f6ffnen.", "Das Laden der Termine dauert zu lange. Bitte nutze den Link zum Kalender oben."),
             network: text("Der Kalender ist derzeit nicht erreichbar. Bitte den Kalender oben \u00f6ffnen.", "Wir k\u00f6nnen die Termine gerade nicht laden. Bitte nutze den Link zum Kalender oben."),
             invalid: text("Der Kalender liefert keine g\u00fcltigen Termindaten. Bitte den Kalender oben \u00f6ffnen.", "Die Daten aus dem Kalender sind fehlerhaft. Bitte nutze den Link zum Kalender oben.")
@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }).slice(0, 5);
 
         if (paused && state === "loading") {
-            status.textContent = text("Noch keine Termine geladen.", "Es wurden noch keine Termine geladen.");
+            status.textContent = text("Noch keine Termine geladen.", "Wir haben noch keine Termine geladen.");
         } else if (state !== "ready") {
             status.textContent = messages[state];
         } else if (invalidEvents) {

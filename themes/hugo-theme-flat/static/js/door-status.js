@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
         for (const value of ["open", "closed", "unknown"]) {
             document.body.classList.toggle("door_" + value, doorState === value);
         }
-        const bannerText = known ? open ? text("Hackerh\u00fctte ge\u00f6ffnet", "Die Hackerh\u00fctte ist offen.") : text("Hackerh\u00fctte geschlossen", "Die Hackerh\u00fctte ist zu.") : state === "loading" && !paused ? text("T\u00fcrstatus wird geladen...", "Wir pr\u00fcfen, ob die H\u00fctte offen ist...") : text("T\u00fcrstatus unbekannt", "Ob die H\u00fctte offen ist, wissen wir gerade nicht.");
+        const bannerText = known ? open ? text("Hackerh\u00fctte ge\u00f6ffnet", "Die Hackerh\u00fctte ist offen.") : text("Hackerh\u00fctte geschlossen", "Die Hackerh\u00fctte ist zu.") : state === "loading" && !paused ? text("T\u00fcrstatus wird geladen...", "Wir pr\u00fcfen gerade: Ist die Hackerh\u00fctte offen?") : text("T\u00fcrstatus unbekannt", "Wir wissen gerade nicht: Ist die Hackerh\u00fctte offen?");
         if (bannerLabel && bannerLabel.textContent !== bannerText) bannerLabel.textContent = bannerText;
         if (favicon) {
             const href = panel.dataset.faviconBase + (known ? open ? "favopen.png" : "favclosed.png" : "fav.png");
