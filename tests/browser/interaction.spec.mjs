@@ -57,6 +57,14 @@ test("settings work with blocked storage", async ({ page }) => {
     await expect(page.locator("html")).toHaveAttribute("data-language", "easy");
 });
 
+test("easy-language switch carries the draft note", async ({ page }) => {
+    await mockServices(page);
+    await page.goto("/");
+    await page.locator("#a11y-toggle").click();
+    await expect(page.locator("#easy-language-note")).toBeVisible();
+    await expect(page.locator("#easy-language")).toHaveAccessibleDescription("Entwurf: Die Texte können noch Fehler haben.");
+});
+
 test("original content and navigation work without JavaScript", async ({ browser }) => {
     const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 320, height: 900 } });
     const page = await context.newPage();
