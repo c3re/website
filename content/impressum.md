@@ -136,8 +136,3 @@ Christian Keßen
 Graf-Bernadotte-Str. 4  
 45699 Herten
 
-# Bankverbindung
-
-Konto DE66 4286 1387 0260 2961 00  
-BIC GENODEM1BOB Volksbank Westmünsterland eG  
-Gerne nehmen wir hier auch Spenden zur Unterstützung unserer Tätigkeit entgegen.
