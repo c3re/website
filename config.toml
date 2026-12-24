@@ -49,6 +49,11 @@ url = "https://dienste.c3re.de/"
 weight = 90
 
 [[menus.main]]
+name = "Spenden"
+url = "https://spenden.c3re.de/"
+weight = 100
+
+[[menus.main]]
 name = "Kontakt"
 url = "/kontakt/"
 weight = 120

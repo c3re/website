@@ -1,0 +1,32 @@
+services:
+  web:
+    image: nginx:stable-alpine
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.spenden.entrypoints=http"
+      - "traefik.http.routers.spenden.rule=Host(`spenden.c3re.de`)"
+      - "traefik.http.middlewares.spenden-https-redirect.redirectscheme.scheme=https"
+      - "traefik.http.routers.spenden.middlewares=spenden-https-redirect"
+      - "traefik.http.routers.spenden-secure.entrypoints=https"
+      - "traefik.http.routers.spenden-secure.rule=Host(`spenden.c3re.de`)"
+      - "traefik.http.routers.spenden-secure.tls=true"
+      - "traefik.http.routers.spenden-secure.tls.certresolver=http"
+      - "traefik.http.routers.spenden-secure.service=spenden"
+      - "traefik.http.services.spenden.loadbalancer.server.port=80"
+      - "traefik.docker.network=traefik_proxy"
+    volumes:
+      - ./html:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - traefik_proxy
+    restart: always
+    mem_limit: 64m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  traefik_proxy:
+    external: true
