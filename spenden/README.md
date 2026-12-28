@@ -20,7 +20,14 @@ tar -C spenden --no-xattrs -cf - docker-compose.yml nginx.conf html | ssh <admin
   'sudo -n sh -c "mkdir -p /opt/docker/spenden && tar -C /opt/docker/spenden --no-same-owner -xf - && cd /opt/docker/spenden && docker compose up -d --force-recreate"'
 ```
 
-Die IBAN steht in `html/index.html` als Text (zweimal, Bildschirm und Druck) und zusätzlich in den beiden
-GiroCode-Bildern. Bei einem Kontowechsel alle Stellen ändern.
+Die IBAN steht in `html/index.html` zweimal als Text (Bildschirm und Druck).
+
+Online-Spenden laufen über den SumUp-Link <https://pay.sumup.com/r/s/Q4KQ92YY>. Er steht in `html/index.html` dreimal als
+`href` (Apple Pay, Google Pay, QR-Code) und steckt in den beiden QR-Bildern (Bildschirm und Druck, `data:image/png`).
+Bei einem neuen Link alle Stellen ändern, QR-Bild neu erzeugen:
+
+```sh
+qrencode -l M -s 10 -m 4 -o qr.png 'https://pay.sumup.com/r/s/Q4KQ92YY'
+```
 
 Offline nehmen: `cd /opt/docker/spenden && docker compose down`, dazu den Menüpunkt aus `config.toml` entfernen.
